@@ -6,10 +6,10 @@ A prototype REST server which uses the cars from GT Sports (video game).  A tech
 
 To try this locally, run the following:
 
-1. `yarn`
-2. `yarn dev`
+1. `pnpm install`
+2. `pnpm dev`
 
-The `yarn dev` command allows you to test the ZEIT Now app locally.
+The `pnpm dev` command allows you to test the ZEIT Now app locally.
 
 ## api
 > localhost:3000 ...

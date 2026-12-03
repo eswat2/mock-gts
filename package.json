@@ -22,15 +22,18 @@
     "printWidth": 100
   },
   "scripts": {
+    "bump": "bumpp patch --commit --tag --push --yes",
+    "release": "pnpm cc && pnpm test && pnpm bump",
+    "preinstall": "npx only-allow pnpm",
     "dev": "vc dev",
     "cc": "prettier --check './**/*.js'",
     "spell": "cspell './**/*.js'",
     "test": "echo skipping...",
-    "predeploy": "yarn version --patch",
-    "deploy": "git push --follow-tags",
     "open": "open https://mock-gts.vercel.app"
   },
   "devDependencies": {
+    "bumpp": "12.3.0",
+    "only-allow": "1.2.2",
     "prettier": "3.10.2"
   }
 }
