@@ -27,7 +27,7 @@
     "spell": "cspell './**/*.js'",
     "test": "echo skipping...",
     "predeploy": "yarn version --patch",
-    "deploy": "vc --prod",
+    "deploy": "git push --follow-tags",
     "open": "open https://mock-gts.vercel.app"
   },
   "devDependencies": {
