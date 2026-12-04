@@ -177,14 +177,4 @@ const randomArray = (length, max) =>
     .fill()
     .map(() => Math.round(Math.random() * max))
 
-export {
-  chance,
-  colors,
-  dataSet,
-  compare,
-  delay,
-  gtCars,
-  gtExotics,
-  gtSports,
-  randomArray,
-}
+export { chance, colors, dataSet, compare, delay, gtCars, gtExotics, gtSports, randomArray }

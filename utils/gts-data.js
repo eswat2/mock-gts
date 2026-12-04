@@ -340,6 +340,4 @@ const data = list.map((car) => {
   return { make, model, group, year }
 })
 
-export {
-  data,
-}
+export { data }

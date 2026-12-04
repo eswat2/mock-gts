@@ -56,7 +56,4 @@ const stats = () => {
 const filters = { nonExotics, exotics, makes, groups, ids }
 const gts = { data, total, allGroups, allMakes, stats }
 
-export {
-  filters,
-  gts,
-}
+export { filters, gts }
